@@ -10,9 +10,11 @@ public class VeterinarioResponseDto {
     }
     
     private String id;
+    private String extra;
 
-    public VeterinarioResponseDto(String id) {
+    public VeterinarioResponseDto(String id, String extra) {
         this.id = id;
+        this.extra = extra;
     }
 
     

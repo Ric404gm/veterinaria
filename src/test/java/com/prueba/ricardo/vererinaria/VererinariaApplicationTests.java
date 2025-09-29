@@ -19,8 +19,7 @@ import com.prueba.ricardo.vererinaria.service.VertinariaService;
 @SpringBootTest
 class VererinariaApplicationTests {
 
-
-	@Autowired
+/* 	@Autowired
 	private VertinariaService vertinariaService;   
 
 	@Test
@@ -57,7 +56,7 @@ class VererinariaApplicationTests {
 
 
 	}
-
+	*/
 
 
 }

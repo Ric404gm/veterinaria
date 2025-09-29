@@ -15,6 +15,7 @@ import com.prueba.ricardo.vererinaria.persistence.entity.PropiertarioEnt;
 import com.prueba.ricardo.vererinaria.persistence.entity.VeterinarioEnt;
 import com.prueba.ricardo.vererinaria.persistence.repository.CitaEntRepository;
 import com.prueba.ricardo.vererinaria.persistence.repository.VeterinarioRepository;
+import org.springframework.beans.factory.annotation.Value;
 
 @Service
 public class VeterinariaServiceImpl  implements VertinariaService {
@@ -24,6 +25,13 @@ public class VeterinariaServiceImpl  implements VertinariaService {
     private  VeterinarioRepository veterinarioRepository;
     @Autowired
     private  CitaEntRepository citaEntRepository;
+    
+    @Value("${VETERINARIA_APP}")
+    private String app;
+
+    @Value("${VETERINARIA_KEY}")
+    private String key;
+
 
 
     @Override
@@ -33,7 +41,7 @@ public class VeterinariaServiceImpl  implements VertinariaService {
         {      
             ModelMapper mapper = new ModelMapper();      
             return  new  VeterinarioResponseDto(this.veterinarioRepository.save( 
-                    mapper.map(veterinarioDto, VeterinarioEnt.class) ).getCedula());
+                    mapper.map(veterinarioDto, VeterinarioEnt.class) ).getCedula()," * APP:" +  app+ " * KEY: "+ key  + " * ");
 
         }
         catch (Exception e)

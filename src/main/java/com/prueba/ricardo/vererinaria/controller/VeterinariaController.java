@@ -21,7 +21,7 @@ import com.prueba.ricardo.vererinaria.service.VertinariaService;
 @RestController
 @RequestMapping("/veterinaria")
 public class VeterinariaController {
-    
+
     @Autowired
     private VertinariaService vertinariaService;
 
